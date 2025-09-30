@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> my portfolio landing page</title>
+    <link rel="stylesheet" href="web.css">
+ </head>
+ <body>
+    <header>
+        <div class="logo" style="color: #00bcd4; font-size: 28px; font-weight: bold;">MyPortfolio</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">about</a></li>
+                <li><a href="#skills">skills</a></li>
+                <li><a href="#project">project</a></li>
+                <li><a href="#contact">contact</a></li>
+
+            </ul>
+        </nav>
+    </header>
+    <!-- hero section  -->
+    <section id="home" class="hero">
+        <h1>Hi,i am <span> Preeti Aanjna</span></h1>
+        <p>Aspiring web developer | Creative Designer | Tech Enthusiast</p>
+        <div class="round-img"></div>
+        <a href="#contact" class="btn" style="background: #ff4081; padding: 12px 24px; border-radius: 5px; color: #fff;"> Hire me</a>
+        <button id="darkModeBtn">Dark mode</button>
+    </section>
+    <!-- about section -->
+    <section id="about" class="class">
+        <h2 style="text-align: center; color: #faf8f8;"> ALL about me, my Skills  and Projects </h2>
+        <div class="about-content">
+            <p>
+                i am passionate developer with expertise in web  technologies like html, css, javascript,React,Tailwandcss.
+                i enjoy building clean, user-friendly, and creative websites.
+            </p>
+             <a href="resume.pdf" class="btn" download>Download Resume </a>
+        </div>
+    </section>
+    <!-- skills section -->
+     <div id="sandp">
+         <section id="skills" class="skills">
+        <h2> Skills</h2>
+        <ul>
+            <li> HTML / CSS</li>
+            <li> javascript</li>
+            <li> React.js</li>
+            <li> Node.js</li>
+            <li> Database(MongoDB, MySQL)</li>
+        </ul>
+    </section>
+    <!-- projrct section  -->
+     <section id="projects">
+         <h2>Projects</h2>
+     <div class="projects-grid" id="projectList">
+        <div class=" project-card">
+            <h3>Portfolio websites</h3>
+            <p> A responsive portfolio  built with HTML, CSS JS.</p>
+        </div>
+     </div>
+     <button id="loadProjectsBtn">Load More Projects</button>
+   </section>
+     <!-- contact section  -->
+      <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="name" required>
+            <input type="email" id="email" placeholder="email" required>
+            <textarea  id="message" placeholder="Message(min 10 chars)" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+        <p id="formFeedback"></p>
+      </section>
+      <!-- <script src="web.js"></script> -->
+      <footer>
+        <p> 2025 preeti aanjna | All Rights Reserved</p>
+
+      </footer>
+      <script src="web.js"></script>
+      
+
+ </body>
+ 
